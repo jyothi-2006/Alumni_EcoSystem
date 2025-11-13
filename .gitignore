@@ -1,0 +1,103 @@
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDEs and editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.vscode-test/
+
+# Eclipse/STS
+.project
+.classpath
+.cproject
+.settings/
+.springBeans
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Java & Archives
+*.class
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Keep wrapper JAR tracked if present
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# Logs
+*.log
+*.log.*
+logs/
+log/
+hs_err_pid*
+replay_pid*
+
+# Coverage
+coverage/
+*.lcov
+jacoco.exec
+jacoco*.exec
+site/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Temp files
+.tmp/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+.cache/
+out/
+
+# Env/Secrets
+.env
+.env.*
+*.local
+
+# Docker
+Dockerfile.local
+docker-data/
+*.pid
+
